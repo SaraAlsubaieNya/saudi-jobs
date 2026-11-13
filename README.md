@@ -9,7 +9,7 @@ LinkedIn, Indeed, Bayt, Glassdoor, and company career sites).
 ## Key findings
 
 <!-- STATS:START -->
-**Latest snapshot (Nov 06, 2026): 113 postings** · junior/entry roles: 12% · mention GenAI/LLMs: 19% · require Arabic: 16%
+**Latest snapshot (Nov 13, 2026): 100 postings** · junior/entry roles: 8% · mention GenAI/LLMs: 16% · require Arabic: 20%
 <!-- STATS:END -->
 
 - **Junior/entry roles are scarce** — the Saudi data market is overwhelmingly
